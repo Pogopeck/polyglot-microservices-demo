@@ -1,0 +1,24 @@
+version: '3.8'
+
+services:
+  go-auth:
+    build: ./go-auth-service
+    ports:
+      - "8080:8080"
+    environment:
+      - PORT=8080
+    networks:
+      - micro-net
+
+  python-ai:
+    build: ./python-ai-service
+    ports:
+      - "8000:8000"
+    environment:
+      - PORT=8000
+    networks:
+      - micro-net
+
+networks:
+  micro-net:
+    driver: bridge

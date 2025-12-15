@@ -1,0 +1,17 @@
+# Binaries
+go-auth-service/main
+python-ai-service/__pycache__/
+python-ai-service/venv/
+python-ai-service/.venv/
+
+# Logs & temp
+*.log
+*.tmp
+
+# IDE
+.vscode/
+*.swp
+.DS_Store
+
+# Docker
+.dockerignore
